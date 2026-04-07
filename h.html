@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Colors Demo</title>
+    <style>
+        /* h1 with red color */
+        h1 {
+            color: red;
+        }
+
+        /* p with blue color */
+        p {
+            color: blue;
+        }
+
+        /* .box class with gray background */
+        .box {
+            background-color: gray;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        /* element with id main with green color */
+        #main {
+            color: green;
+        }
+
+        /* two elements with same class */
+        .shared {
+            font-weight: bold;
+            color: purple;
+        }
+
+        /* unique id element */
+        #unique {
+            color: orange;
+            font-style: italic;
+        }
+
+        /* colors using different formats */
+        .hex {
+            color: #ff5733; /* hex */
+        }
+
+        .rgb {
+            color: rgb(0, 128, 255); /* rgb */
+        }
+
+        .rgba {
+            color: rgba(255, 0, 0, 0.5); /* rgba with transparency */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Red Heading</h1>
+
+    <p>Blue paragraph text</p>
+
+    <div id="main">
+        This is the main section (green text)
+    </div>
+
+    <div class="box">
+        This is a gray box
+    </div>
+
+    <!-- Two elements with same class -->
+    <div class="shared">First shared element</div>
+    <div class="shared">Second shared element</div>
+
+    <!-- Unique id -->
+    <div id="unique">Unique styled element</div>
+
+    <!-- Different color formats -->
+    <p class="hex">This text uses HEX color</p>
+    <p class="rgb">This text uses RGB color</p>
+    <p class="rgba">This text uses RGBA color (transparent)</p>
+
+</body>
+</html>
